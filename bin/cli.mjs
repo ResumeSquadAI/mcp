@@ -10,7 +10,7 @@
 
 import readline from "node:readline";
 
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 const DEFAULT_ENDPOINT = "https://www.resumesquadai.com/api/mcp";
 const ENDPOINT = (process.env.RESUMESQUAD_MCP_URL || DEFAULT_ENDPOINT).trim();
 const REQUEST_TIMEOUT_MS = 25_000;
