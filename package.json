@@ -1,0 +1,48 @@
+{
+  "name": "@resumesquadai/mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.resumesquadai/mcp",
+  "description": "Zero-dependency MIT stdio bridge for ResumeSquadAI's free read-only ATS & Direct-ATS Job Map MCP server.",
+  "license": "MIT",
+  "author": "Syed Ahmad Shaan <support@resumesquadai.com>",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "resumesquadai-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ats",
+    "resume",
+    "resumesquadai",
+    "career",
+    "jobs",
+    "greenhouse",
+    "lever",
+    "ashby",
+    "claude-code",
+    "claude-desktop",
+    "cursor"
+  ],
+  "homepage": "https://www.resumesquadai.com/mcp",
+  "bugs": {
+    "url": "https://github.com/ResumeSquadAI/mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ResumeSquadAI/mcp.git"
+  }
+}
