@@ -1,7 +1,7 @@
 {
   "name": "@resumesquadai/mcp",
   "version": "1.0.0",
-  "mcpName": "io.github.resumesquadai/mcp",
+  "mcpName": "io.github.ResumeSquadAI/mcp",
   "description": "Zero-dependency MIT stdio bridge for ResumeSquadAI's free read-only ATS & Direct-ATS Job Map MCP server.",
   "license": "MIT",
   "author": "Syed Ahmad Shaan <support@resumesquadai.com>",
