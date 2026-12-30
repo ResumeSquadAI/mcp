@@ -10,6 +10,18 @@
   "homepage": "https://www.resumesquadai.com/mcp",
   "repository": "https://github.com/ResumeSquadAI/mcp",
   "license": "MIT",
+  "logo": "./.cursor-plugin/logo.png",
+  "keywords": [
+    "ats",
+    "resume",
+    "job-search",
+    "career",
+    "ghost-jobs",
+    "greenhouse",
+    "lever",
+    "ashby",
+    "mcp"
+  ],
   "skills": "./.agents/skills/",
   "mcpServers": "./.mcp.json"
 }

@@ -10,12 +10,7 @@
   "homepage": "https://www.resumesquadai.com/mcp",
   "repository": "https://github.com/ResumeSquadAI/mcp",
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://www.resumesquadai.com/mcp",
-  "supportUrl": "https://github.com/ResumeSquadAI/mcp/issues",
-  "privacyPolicyUrl": "https://www.resumesquadai.com/privacy",
   "skills": "./.agents/skills/",
-  "mcpServers": "./.mcp.json",
   "keywords": [
     "ats",
     "resume",
