@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "resumesquadai_mcp": {
+      "serverUrl": "https://www.resumesquadai.com/api/mcp"
+    }
+  }
+}

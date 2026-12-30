@@ -1,0 +1,23 @@
+{
+  "name": "resumesquadai",
+  "version": "1.0.1",
+  "description": "Free read-only deterministic ATS scoring (sigma=0.0), parser X-ray, AI-cliché & ghost-job checks, and live direct-ATS job search across verified employer ATS boards.",
+  "author": {
+    "name": "Syed Ahmad Shaan",
+    "url": "https://www.resumesquadai.com"
+  },
+  "homepage": "https://www.resumesquadai.com/mcp",
+  "repository": "https://github.com/ResumeSquadAI/mcp",
+  "license": "MIT",
+  "keywords": [
+    "ats",
+    "resume",
+    "job-search",
+    "career",
+    "ghost-jobs",
+    "mcp",
+    "codex"
+  ],
+  "skills": "./.agents/skills/",
+  "mcpServers": "./.mcp.json"
+}

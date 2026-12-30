@@ -1,0 +1,17 @@
+{
+  "name": "resumesquadai",
+  "owner": {
+    "name": "ResumeSquadAI",
+    "email": "support@resumesquadai.com"
+  },
+  "metadata": {
+    "description": "ResumeSquadAI: Free read-only deterministic ATS scoring, ghost-job detection, and direct-ATS job search."
+  },
+  "plugins": [
+    {
+      "name": "resumesquadai",
+      "source": "./",
+      "description": "Free read-only deterministic ATS scoring (sigma=0.0), parser X-ray, AI-cliché & ghost-job checks, and live direct-ATS job search across verified employer ATS boards. Zero API keys, zero CV storage."
+    }
+  ]
+}

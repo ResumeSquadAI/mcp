@@ -1,0 +1,20 @@
+{
+  "name": "resumesquadai",
+  "metadata": {
+    "description": "Free read-only deterministic ATS resume audits, ghost-job detection, and direct employer ATS job search via ResumeSquadAI MCP.",
+    "version": "1.0.1"
+  },
+  "owner": {
+    "name": "ResumeSquadAI",
+    "url": "https://www.resumesquadai.com"
+  },
+  "plugins": [
+    {
+      "name": "resumesquadai",
+      "source": "./",
+      "description": "Free read-only deterministic ATS scoring (sigma=0.0), parser X-ray, AI-cliché & ghost-job checks, and live direct-ATS job search. Zero API keys, zero CV storage.",
+      "category": "productivity",
+      "version": "1.0.1"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "resumesquadai",
+  "displayName": "ResumeSquadAI",
+  "version": "1.0.1",
+  "description": "Free read-only ATS scoring, parser X-ray, AI-cliché and ghost-job audits, plus verified direct-ATS job search across Greenhouse, Lever, Ashby, Workable, SmartRecruiters, and Recruitee.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find fresh remote engineering or product jobs posted directly on verified employer ATS boards",
+    "Score my resume deterministically against this direct ATS job URL and list missing keywords",
+    "Audit this job posting for ghost-job red flags and check my resume for AI clichés"
+  ],
+  "author": {
+    "name": "Syed Ahmad Shaan",
+    "url": "https://www.resumesquadai.com"
+  },
+  "homepage": "https://www.resumesquadai.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ResumeSquadAI/mcp"
+  }
+}
